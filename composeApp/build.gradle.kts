@@ -29,6 +29,12 @@ kotlin {
         desktopMain.dependencies {
             implementation(compose.desktop.currentOs)
             implementation(libs.kotlinx.coroutinesSwing)
+            
+            // Document conversion libraries
+            implementation("org.apache.pdfbox:pdfbox:2.0.27")
+            
+            // Video conversion libraries
+            implementation("org.bytedeco:javacv-platform:1.5.8")
         }
     }
 }
