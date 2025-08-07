@@ -17,6 +17,7 @@ kotlin {
             implementation(compose.runtime)
             implementation(compose.foundation)
             implementation(compose.material3)
+            implementation(compose.material.material-icons-extended)
             implementation(compose.ui)
             implementation(compose.components.resources)
             implementation(compose.components.uiToolingPreview)
@@ -32,6 +33,8 @@ kotlin {
             
             // Document conversion libraries
             implementation("org.apache.pdfbox:pdfbox:2.0.27")
+            implementation("org.apache.poi:poi-ooxml:5.2.5")
+            implementation("com.github.librepdf:openpdf:1.3.30")
             
             // Video conversion libraries
             implementation("org.bytedeco:javacv-platform:1.5.8")

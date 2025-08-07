@@ -5,6 +5,7 @@ import androidx.compose.ui.window.application
 import androidx.compose.ui.window.rememberWindowState
 import androidx.compose.ui.unit.DpSize
 import androidx.compose.ui.unit.dp
+import minealex.fileconverter.ui.FileConverterTheme
 
 fun main() = application {
     val windowState = rememberWindowState(size = DpSize(900.dp, 800.dp))
@@ -15,6 +16,8 @@ fun main() = application {
         state = windowState,
         resizable = true
     ) {
-        App()
+        FileConverterTheme {
+            App()
+        }
     }
 }
